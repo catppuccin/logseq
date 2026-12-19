@@ -23,7 +23,7 @@
     "@catppuccin/highlightjs": "^1.0.0",
     "@catppuccin/palette": "^1.1.0",
     "rimraf": "^6.0.0",
-    "sass": "^1.55.0"
+    "sass": "^2.0.0"
   },
   "logseq": {
     "themes": [
